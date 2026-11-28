@@ -296,7 +296,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T17:14:58.938Z",
+    "last_updated": "2026-11-28T15:58:21.039Z",
     "original_repository_info": {
       "archived": false,
       "description": "📚 菜鸟成长手册🚀  CS系列 、云原生系列、区块链系列、web3系列🔥、Golang系列💡......",
@@ -304,11 +304,11 @@
       "id": 444328164,
       "language": "HTML",
       "license": "BSL-1.0",
-      "last_commit": "2026-11-23T20:10:27Z",
+      "last_commit": "2026-11-27T18:09:17Z",
       "open_issues": 0,
       "owner": "cubxxw",
       "repo": "awesome-cs-cloudnative-blockchain",
-      "stars": 1376,
+      "stars": 1375,
       "topics": [
         "awesome",
         "blockchain",
@@ -326,7 +326,7 @@
         "web"
       ]
     },
-    "original_repository_sha": "88cee132dc87f826b945d34c03c1862381baf2fc",
+    "original_repository_sha": "969ce51c523ad73d5c66cfbebe19235f1e1e9bf6",
     "enhanced_repository": "enhansome/enhansome-cs-cloudnative-blockchain",
     "enhanced_repository_description": null,
     "title": "Awesome 菜鸟的成长手册 with stars"
